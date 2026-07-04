@@ -1,0 +1,7 @@
+
+Weather Report
+--------------
+City: chennai
+Temperature: 34 °C
+Humidity: 60 %
+Condition: Haze
